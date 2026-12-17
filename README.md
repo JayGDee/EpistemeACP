@@ -27,6 +27,8 @@ Episteme's memory and reasoning loop are structured around distinct developmenta
 2. Adolescent Phase (~505,000+ Verified Claims — Current): Broad cross-domain ingestion across 35+ fields, autonomous domain creation, and active self-auditing of logical consistency prior to hypothesis submission.
 3. Mature Refinement Phase (2,000,000+ Verified Claims — Target): Shift from breadth-first acquisition to high-density pruning, invariant distillation, and formal verification.
 
+NOTE: TO BEST READ THE JOURNAL, READ IT IN "CODE" MODE.
+
 Research Papers & Technical Documentation
 
 The theoretical framework and system architecture underlying Episteme ACP are archived on Zenodo:
